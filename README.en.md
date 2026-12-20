@@ -8,7 +8,7 @@
 
 [![agents](https://img.shields.io/badge/agents-200-brightgreen)](./ROUTER.md)
 [![domains](https://img.shields.io/badge/domains-14-blue)](./ROUTER.md)
-[![license](https://img.shields.io/badge/license-MIT-black)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![skill](https://img.shields.io/badge/Agent%20Skills-standard-orange)](./SKILL.md)
 
 [ROUTER table](./ROUTER.md) · [SCHEMA spec](./docs/SCHEMA.md)
@@ -434,8 +434,10 @@ Edit an agent only in `agents/<slug>.md`, then run `npm run check` before commit
 
 ## License
 
-[MIT](./LICENSE) © HeiGeAi
+Original work is available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties defined there. Earlier MIT versions and third-party materials retain their original licenses.
+
+© HeiGeAi
 
 ## More open-source tools
 
-This project is part of the HeiGe AI open-source arsenal. Browse all projects with purpose and license at [heigeai.com/opensource](https://www.heigeai.com/en/opensource/).
+Browse other HeiGeAi projects and their licenses at [heigeai.com/opensource](https://www.heigeai.com/en/opensource/).

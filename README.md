@@ -8,7 +8,7 @@
 
 [![agents](https://img.shields.io/badge/agents-200-brightgreen)](./ROUTER.md)
 [![domains](https://img.shields.io/badge/domains-14-blue)](./ROUTER.md)
-[![license](https://img.shields.io/badge/license-MIT-black)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![skill](https://img.shields.io/badge/Agent%20Skills-standard-orange)](./SKILL.md)
 
 [路由总表 ROUTER](./ROUTER.md) · [格式规范 SCHEMA](./docs/SCHEMA.md)
@@ -437,8 +437,10 @@ ROUTER.md           人读路由表(按域分组)
 
 ## License
 
-[MIT](./LICENSE) © HeiGeAi(问问黑哥)
+本项目的原创部分采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。该许可不向 Anthropic 及第 2 条列明的其他主体授权。此前按 MIT 发布的版本仍适用 MIT，第三方内容保留原许可。
+
+© HeiGeAi（问问黑哥）
 
 ## 更多开源工具
 
-本项目属于问问黑哥的开源武器库。全部开源项目的清单、用途和协议,见 [heigeai.com/opensource](https://www.heigeai.com/opensource/)。
+问问黑哥的其他项目、用途和许可说明,见 [heigeai.com/opensource](https://www.heigeai.com/opensource/)。
