@@ -177,8 +177,8 @@ import pytest
 from app.service import create_user, ValidationError
 
 @pytest.mark.parametrize("payload, expected", [
-    ({"name": "正常", "email": "a@b.com"}, "ok"),       # 正常
-    ({"name": "", "email": "a@b.com"}, "error"),          # 边界: 空名
+    ({"name": "正常", "email": "user@example.com"}, "ok"),       # 正常
+    ({"name": "", "email": "user@example.com"}, "error"),          # 边界: 空名
     ({"name": "x", "email": "bad-email"}, "error"),       # 异常: 错邮箱
 ])
 def test_create_user_branches(payload, expected):
